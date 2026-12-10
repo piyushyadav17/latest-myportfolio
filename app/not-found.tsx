@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { PortfolioShell } from "@/components/portfolio-shell";
+export default function NotFound(){return <PortfolioShell><section className="py-16 sm:py-28"><p className="text-xs font-semibold uppercase tracking-[.18em] text-[#77766b]">404 / Not found</p><h1 className="mt-4 text-5xl font-semibold tracking-[-.06em] sm:text-7xl">This page moved.</h1><p className="mt-4 text-base leading-7 text-[#65645d]">The page you are looking for is not available. Find the rest of my work on the homepage.</p><Link href="/" className="mt-7 inline-flex rounded-full bg-[#242522] px-5 py-3 text-sm font-semibold text-white">Back to portfolio</Link></section></PortfolioShell>}
